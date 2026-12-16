@@ -34,7 +34,43 @@ Add keys inside the app (the model button, bottom-left). They are saved only on 
 ## Credits
 Made by **MASVAG**: Mathews, Saarang and Vighnesh.
 Built on OpenJarvis. Thanks to its authors.
+Jarvis beginner's guide
+Part 1: Install
 
+Step 1: Install Python (one time)
+
+Go to python.org/downloads and download the latest Python (3.10 or newer).
+Run the installer. Tick the box "Add Python to PATH" at the bottom of the first screen, then click Install Now.
+
+Step 2: Download Jarvis
+
+Go to your repo: github.com/AMCA-IN/jarvis-ui
+Click the green Code button, then Download ZIP.
+Right-click the ZIP, choose Extract All, and open the extracted folder (you should see app.py inside).
+
+Step 3: Open Command Prompt in that folder
+Click the folder's address bar, type cmd, and press Enter.
+
+Step 4: Install the parts Jarvis needs. Run this and wait until it finishes (it can take a few minutes):
+
+pip install -r requirements.txt
+Part 2: Run it
+python app.py
+
+A Jarvis window opens. To start it again later, repeat Step 3 and run python app.py. Closing the window quits Jarvis.
+
+Part 3: Give it a brain (add a model)
+
+Jarvis needs an AI model to talk to. Pick one:
+
+Option A: Gemini (free key, easiest)
+
+Go to Google AI Studio and create a new API key.
+In Jarvis, click the model button (bottom-left).
+Choose Gemini, paste your key, and save.
+
+Option B: Local and free, no key
+Install Ollama or LM Studio, download a model in it, then pick Ollama (local) or LM Studio (local) in the same model menu.
 ## License
 Free to use, change and share for **noncommercial** purposes under the
 [PolyForm Noncommercial License 1.0.0](LICENSE). You must keep the credits to MASVAG
