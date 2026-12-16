@@ -1,0 +1,18 @@
+{
+ "manifest_version": 3,
+ "name": "Jarvis Bridge",
+ "version": "6.0",
+ "description": "Lets your local Jarvis list, close and control browser tabs (scroll, click, read, skip ads) when you ask.",
+ "permissions": [
+  "tabs",
+  "alarms",
+  "scripting",
+  "storage"
+ ],
+ "host_permissions": [
+  "<all_urls>"
+ ],
+ "background": {
+  "service_worker": "background.js"
+ }
+}

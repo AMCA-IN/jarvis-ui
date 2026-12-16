@@ -1,0 +1,35 @@
+# Secrets and your personal data (created next to the app when you run it)
+.env
+*.key
+providers.json
+settings.json
+core_memory.json
+gamemode.json
+gamemode_state.json
+jarvis.log
+webview-data/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Build output (put Jarvis.exe in GitHub Releases instead)
+build/
+dist/
+*.exe
+*.spec
+
+# Node
+node_modules/
+
+# Old versions and update zips
+jarvis-v9.html
+*.zip
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
