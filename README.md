@@ -31,7 +31,7 @@ Run `build.bat`. The app is created at `dist\Jarvis.exe`.
 Add keys inside the app (the model button, bottom-left). They are saved only on your PC in
 `providers.json` next to the app, which is excluded from git. Never commit keys.
 
-## Credits
+## Credits and installation guide  
 Made by **MASVAG**: Mathews, Saarang and Vighnesh.
 Built on OpenJarvis. Thanks to its authors.
 Jarvis beginner's guide
